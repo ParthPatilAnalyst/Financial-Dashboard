@@ -8,6 +8,10 @@ The **Financial Dashboard** is a comprehensive and interactive Power BI solution
 
 This project was developed to replace manual reporting systems and deliver real-time insights across multiple financial areas such as revenue, profitability, cash flow, and budget tracking.
 
+![image alt](https://github.com/ParthPatilAnalyst/Financial-Dashboard/blob/da780946350b534aaec4aa727e17304f2e3f7754/1.png)
+![image alt](https://github.com/ParthPatilAnalyst/Financial-Dashboard/blob/da780946350b534aaec4aa727e17304f2e3f7754/2.png)
+![image alt](https://github.com/ParthPatilAnalyst/Financial-Dashboard/blob/da780946350b534aaec4aa727e17304f2e3f7754/3%20(1).png)
+![image alt](https://github.com/ParthPatilAnalyst/Financial-Dashboard/blob/da780946350b534aaec4aa727e17304f2e3f7754/4.png)
 ---
 
 ## Project Description
